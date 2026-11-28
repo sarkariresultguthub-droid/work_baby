@@ -96265,3 +96265,38 @@
 2026-11-28 18:00:14,607 [INFO] ✅ [run_once] Check complete. any_new_post=True
 2026-11-28 18:00:14,607 [INFO] ============================================================
 
+2026-11-28 23:34:53,598 [INFO] 
+============================================================
+2026-11-28 23:34:53,598 [INFO] 🔍 [run_once] Check started at 2026-11-28T23:34:53.598605Z
+2026-11-28 23:34:53,598 [INFO] ============================================================
+2026-11-28 23:34:53,598 [INFO] [SarkariResult] [Latest Job] Checking https://www.sarkariresult.com/latestjob/ ...
+2026-11-28 23:34:57,721 [INFO] [SarkariResult] [Latest Job] No new post. Skipping.
+2026-11-28 23:34:57,722 [INFO] ⏭️  [SarkariResult] [Latest Job] No new post.
+2026-11-28 23:34:57,722 [INFO] [SarkariResult] [Admit Card] Checking https://www.sarkariresult.com/admitcard/ ...
+2026-11-28 23:35:04,204 [INFO] [SarkariResult] [Admit Card] No new post. Skipping.
+2026-11-28 23:35:04,206 [INFO] ⏭️  [SarkariResult] [Admit Card] No new post.
+2026-11-28 23:35:04,206 [INFO] [SarkariResult] [Results] Checking https://www.sarkariresult.com/result/ ...
+2026-11-28 23:35:08,952 [INFO] [SarkariResult] [Results] No new post. Skipping.
+2026-11-28 23:35:08,953 [INFO] ⏭️  [SarkariResult] [Results] No new post.
+2026-11-28 23:35:08,953 [INFO] [SarkariResult] [Answer Key] Checking https://www.sarkariresult.com/answerkey/ ...
+2026-11-28 23:35:10,941 [INFO] [SarkariResult] [Answer Key] No new post. Skipping.
+2026-11-28 23:35:10,941 [INFO] ⏭️  [SarkariResult] [Answer Key] No new post.
+2026-11-28 23:35:10,941 [INFO] [SarkariResult] [Syllabus] Checking https://www.sarkariresult.com/syllabus/ ...
+2026-11-28 23:35:13,374 [INFO] [SarkariResult] [Syllabus] No new post. Skipping.
+2026-11-28 23:35:13,374 [INFO] ⏭️  [SarkariResult] [Syllabus] No new post.
+2026-11-28 23:35:13,374 [INFO] [SarkariResult] [Admission] Checking https://www.sarkariresult.com/admission/ ...
+2026-11-28 23:35:16,342 [INFO] [SarkariResult] [Admission] No new post. Skipping.
+2026-11-28 23:35:16,342 [INFO] ⏭️  [SarkariResult] [Admission] No new post.
+2026-11-28 23:35:16,342 [INFO] [SarkariResult] [Certificate] Checking https://www.sarkariresult.com/certificate/ ...
+2026-11-28 23:35:17,591 [INFO] [SarkariResult] [Certificate] No new post. Skipping.
+2026-11-28 23:35:17,592 [INFO] ⏭️  [SarkariResult] [Certificate] No new post.
+2026-11-28 23:35:17,592 [INFO] [SarkariResult] [Outsourcing / Offline Jobs] Checking https://www.sarkariresult.com/outsourcing/ ...
+2026-11-28 23:35:19,435 [INFO] [SarkariResult] [Outsourcing / Offline Jobs] No new post. Skipping.
+2026-11-28 23:35:19,436 [INFO] ⏭️  [SarkariResult] [Outsourcing / Offline Jobs] No new post.
+2026-11-28 23:35:19,436 [INFO] [SarkariResult] [Important] Checking https://www.sarkariresult.com/important/ ...
+2026-11-28 23:35:22,943 [INFO] [SarkariResult] [Important] No new post. Skipping.
+2026-11-28 23:35:22,943 [INFO] ⏭️  [SarkariResult] [Important] No new post.
+2026-11-28 23:35:22,943 [INFO] ============================================================
+2026-11-28 23:35:22,943 [INFO] ✅ [run_once] Check complete. any_new_post=False
+2026-11-28 23:35:22,944 [INFO] ============================================================
+

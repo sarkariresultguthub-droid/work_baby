@@ -1,22 +1,23 @@
 {
   "repo": "sarkariresultguthub-droid/work_baby",
-  "generated_at_utc": "2026-12-11T13:57:27.352022+00:00",
-  "date": "2026-12-11",
+  "generated_at_utc": "2026-12-12T07:01:10.496896+00:00",
+  "date": "2026-12-12",
   "runs": {
     "total_runs_today": 1,
     "success": 0,
     "failed": 0,
     "other": 1,
     "run_times_utc": [
-      "2026-12-11T13:55:48Z"
+      "2026-12-12T06:57:31Z"
     ],
-    "last_run_utc": "2026-12-11T13:55:48Z"
+    "last_run_utc": "2026-12-12T06:57:31Z"
   },
   "scraped": {
-    "total_files": 2,
+    "total_files": 5,
     "by_category": {
-      "Latest Job": 1,
-      "Results": 1
+      "Admit Card": 2,
+      "Important": 1,
+      "Latest Job": 2
     }
   }
 }

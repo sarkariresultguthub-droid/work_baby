@@ -102771,3 +102771,112 @@
 2026-12-17 04:53:38,243 [INFO] ✅ [run_once] Check complete. any_new_post=False
 2026-12-17 04:53:38,243 [INFO] ============================================================
 
+2026-12-17 11:28:31,085 [INFO] 
+============================================================
+2026-12-17 11:28:31,085 [INFO] 🔍 [run_once] Check started at 2026-12-17T11:28:31.085197Z
+2026-12-17 11:28:31,085 [INFO] ============================================================
+2026-12-17 11:28:31,085 [INFO] [SarkariResult] [Latest Job] Checking https://www.sarkariresult.com/latestjob/ ...
+2026-12-17 11:28:45,003 [INFO] [SarkariResult] [Latest Job] ✅ 1 NAYA post mila! Full data fetch kar raha hun...
+2026-12-17 11:28:48,391 [INFO] [SarkariResult] 1 posts saved -> data/2026-12-17/Latest Job/
+2026-12-17 11:28:48,896 [ERROR] Telegram error: 404 — {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-17 11:28:48,896 [INFO] ✅ [SarkariResult] [Latest Job] 1 naye posts saved -> data/2026-12-17/Latest Job
+2026-12-17 11:28:48,952 [WARNING] Groq key #1 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:28:49,008 [WARNING] Groq key #2 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:28:49,060 [WARNING] Groq key #3 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:28:49,118 [WARNING] Groq key #4 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:28:49,169 [WARNING] Groq key #5 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:28:49,222 [WARNING] Groq key #6 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:28:49,271 [WARNING] Groq key #7 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:28:49,325 [WARNING] Groq key #8 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:28:49,376 [WARNING] Groq key #9 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:28:49,427 [WARNING] Groq key #10 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:28:49,477 [WARNING] Groq key #11 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:28:49,529 [WARNING] Groq key #12 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:28:49,581 [WARNING] Groq key #13 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:28:49,636 [WARNING] Groq key #14 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:28:49,636 [ERROR] Saari Groq keys fail ho gayin — template fallback use ho raha hai.
+2026-12-17 11:28:49,637 [INFO] Formatted via: template — UP Police SI Confidential & ASI Clerk, Accounts Recruitment 2026 Apply Online for 151 Post
+2026-12-17 11:29:49,759 [ERROR] Publish error: HTTPSConnectionPool(host='careerflora.com', port=443): Max retries exceeded with url: /api/save_scraped_post.php (Caused by NewConnectionError("HTTPSConnection(host='careerflora.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+2026-12-17 11:30:55,925 [ERROR] Publish error: HTTPSConnectionPool(host='careerflora.com', port=443): Max retries exceeded with url: /api/save_scraped_post.php (Caused by NewConnectionError("HTTPSConnection(host='careerflora.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+2026-12-17 11:32:02,095 [ERROR] Publish error: HTTPSConnectionPool(host='careerflora.com', port=443): Max retries exceeded with url: /api/save_scraped_post.php (Caused by NewConnectionError("HTTPSConnection(host='careerflora.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+2026-12-17 11:32:06,095 [INFO] 📊 Format+Publish summary: 1/1 formatted, 0/1 published as draft.
+2026-12-17 11:32:06,095 [INFO] 📝 [Latest Job] Format+Publish: 0/1 drafts saved. Failed: ['UP Police SI Confidential & ASI Clerk, Accounts Recruitment 2026 Apply Online for 151 Post']
+2026-12-17 11:32:06,096 [INFO] [SarkariResult] [Admit Card] Checking https://www.sarkariresult.com/admitcard/ ...
+2026-12-17 11:32:10,796 [INFO] [SarkariResult] [Admit Card] ✅ 1 NAYA post mila! Full data fetch kar raha hun...
+2026-12-17 11:32:14,454 [INFO] [SarkariResult] 1 posts saved -> data/2026-12-17/Admit Card/
+2026-12-17 11:32:14,943 [ERROR] Telegram error: 404 — {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-17 11:32:14,944 [INFO] ✅ [SarkariResult] [Admit Card] 1 naye posts saved -> data/2026-12-17/Admit Card
+2026-12-17 11:32:14,997 [WARNING] Groq key #1 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:32:15,051 [WARNING] Groq key #2 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:32:15,104 [WARNING] Groq key #3 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:32:15,156 [WARNING] Groq key #4 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:32:15,209 [WARNING] Groq key #5 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:32:15,264 [WARNING] Groq key #6 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:32:15,315 [WARNING] Groq key #7 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:32:15,368 [WARNING] Groq key #8 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:32:15,422 [WARNING] Groq key #9 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:32:15,476 [WARNING] Groq key #10 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:32:15,530 [WARNING] Groq key #11 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:32:15,583 [WARNING] Groq key #12 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:32:15,636 [WARNING] Groq key #13 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:32:15,685 [WARNING] Groq key #14 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-17 11:32:15,685 [ERROR] Saari Groq keys fail ho gayin — template fallback use ho raha hai.
+2026-12-17 11:32:15,686 [INFO] Formatted via: template — ISRO URSC Technician and Driver Recruitment 2026 Exam Date for 61 Post
+2026-12-17 11:33:15,795 [ERROR] Publish error: HTTPSConnectionPool(host='careerflora.com', port=443): Max retries exceeded with url: /api/save_scraped_post.php (Caused by NewConnectionError("HTTPSConnection(host='careerflora.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+2026-12-17 11:34:21,903 [ERROR] Publish error: HTTPSConnectionPool(host='careerflora.com', port=443): Max retries exceeded with url: /api/save_scraped_post.php (Caused by NewConnectionError("HTTPSConnection(host='careerflora.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+2026-12-17 11:35:28,013 [ERROR] Publish error: HTTPSConnectionPool(host='careerflora.com', port=443): Max retries exceeded with url: /api/save_scraped_post.php (Caused by NewConnectionError("HTTPSConnection(host='careerflora.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+2026-12-17 11:35:32,013 [INFO] 📊 Format+Publish summary: 1/1 formatted, 0/1 published as draft.
+2026-12-17 11:35:32,014 [INFO] 📝 [Admit Card] Format+Publish: 0/1 drafts saved. Failed: ['ISRO URSC Technician and Driver Recruitment 2026 Exam Date for 61 Post']
+2026-12-17 11:35:32,014 [INFO] [SarkariResult] [Results] Checking https://www.sarkariresult.com/result/ ...
+2026-12-17 11:35:37,754 [INFO] [SarkariResult] [Results] No new post. Skipping.
+2026-12-17 11:35:37,755 [INFO] ⏭️  [SarkariResult] [Results] No new post.
+2026-12-17 11:35:37,755 [INFO] [SarkariResult] [Answer Key] Checking https://www.sarkariresult.com/answerkey/ ...
+2026-12-17 11:35:43,829 [INFO] [SarkariResult] [Answer Key] No new post. Skipping.
+2026-12-17 11:35:43,829 [INFO] ⏭️  [SarkariResult] [Answer Key] No new post.
+2026-12-17 11:35:43,829 [INFO] [SarkariResult] [Syllabus] Checking https://www.sarkariresult.com/syllabus/ ...
+2026-12-17 11:35:46,185 [INFO] [SarkariResult] [Syllabus] No new post. Skipping.
+2026-12-17 11:35:46,185 [INFO] ⏭️  [SarkariResult] [Syllabus] No new post.
+2026-12-17 11:35:46,186 [INFO] [SarkariResult] [Admission] Checking https://www.sarkariresult.com/admission/ ...
+2026-12-17 11:35:48,760 [INFO] [SarkariResult] [Admission] No new post. Skipping.
+2026-12-17 11:35:48,760 [INFO] ⏭️  [SarkariResult] [Admission] No new post.
+2026-12-17 11:35:48,760 [INFO] [SarkariResult] [Certificate] Checking https://www.sarkariresult.com/certificate/ ...
+2026-12-17 11:35:51,111 [INFO] [SarkariResult] [Certificate] No new post. Skipping.
+2026-12-17 11:35:51,111 [INFO] ⏭️  [SarkariResult] [Certificate] No new post.
+2026-12-17 11:35:51,111 [INFO] [SarkariResult] [Outsourcing / Offline Jobs] Checking https://www.sarkariresult.com/outsourcing/ ...
+2026-12-17 11:35:52,888 [INFO] [SarkariResult] [Outsourcing / Offline Jobs] No new post. Skipping.
+2026-12-17 11:35:52,888 [INFO] ⏭️  [SarkariResult] [Outsourcing / Offline Jobs] No new post.
+2026-12-17 11:35:52,888 [INFO] [SarkariResult] [Important] Checking https://www.sarkariresult.com/important/ ...
+2026-12-17 11:35:59,623 [INFO] [SarkariResult] [Important] No new post. Skipping.
+2026-12-17 11:35:59,623 [INFO] ⏭️  [SarkariResult] [Important] No new post.
+2026-12-17 11:35:59,623 [INFO] ============================================================
+2026-12-17 11:35:59,623 [INFO] ✅ [run_once] Check complete. any_new_post=True
+2026-12-17 11:35:59,623 [INFO] ============================================================
+

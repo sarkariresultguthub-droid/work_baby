@@ -104445,3 +104445,77 @@
 2026-12-19 04:08:36,785 [INFO] ✅ [run_once] Check complete. any_new_post=False
 2026-12-19 04:08:36,785 [INFO] ============================================================
 
+2026-12-19 10:29:06,841 [INFO] 
+============================================================
+2026-12-19 10:29:06,841 [INFO] 🔍 [run_once] Check started at 2026-12-19T10:29:06.841716Z
+2026-12-19 10:29:06,841 [INFO] ============================================================
+2026-12-19 10:29:06,841 [INFO] [SarkariResult] [Latest Job] Checking https://www.sarkariresult.com/latestjob/ ...
+2026-12-19 10:29:10,601 [INFO] [SarkariResult] [Latest Job] No new post. Skipping.
+2026-12-19 10:29:10,602 [INFO] ⏭️  [SarkariResult] [Latest Job] No new post.
+2026-12-19 10:29:10,602 [INFO] [SarkariResult] [Admit Card] Checking https://www.sarkariresult.com/admitcard/ ...
+2026-12-19 10:29:15,295 [INFO] [SarkariResult] [Admit Card] No new post. Skipping.
+2026-12-19 10:29:15,296 [INFO] ⏭️  [SarkariResult] [Admit Card] No new post.
+2026-12-19 10:29:15,296 [INFO] [SarkariResult] [Results] Checking https://www.sarkariresult.com/result/ ...
+2026-12-19 10:29:19,606 [INFO] [SarkariResult] [Results] ✅ 1 NAYA post mila! Full data fetch kar raha hun...
+2026-12-19 10:29:21,774 [INFO] [SarkariResult] 1 posts saved -> data/2026-12-19/Results/
+2026-12-19 10:29:22,031 [ERROR] Telegram error: 404 — {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-19 10:29:22,032 [INFO] ✅ [SarkariResult] [Results] 1 naye posts saved -> data/2026-12-19/Results
+2026-12-19 10:29:22,083 [WARNING] Groq key #1 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-19 10:29:22,138 [WARNING] Groq key #2 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-19 10:29:22,191 [WARNING] Groq key #3 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-19 10:29:22,242 [WARNING] Groq key #4 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-19 10:29:22,293 [WARNING] Groq key #5 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-19 10:29:22,344 [WARNING] Groq key #6 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-19 10:29:22,404 [WARNING] Groq key #7 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-19 10:29:22,455 [WARNING] Groq key #8 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-19 10:29:22,507 [WARNING] Groq key #9 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-19 10:29:22,559 [WARNING] Groq key #10 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-19 10:29:22,619 [WARNING] Groq key #11 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-19 10:29:22,673 [WARNING] Groq key #12 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-19 10:29:22,727 [WARNING] Groq key #13 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-19 10:29:22,781 [WARNING] Groq key #14 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-19 10:29:22,781 [ERROR] Saari Groq keys fail ho gayin — template fallback use ho raha hai.
+2026-12-19 10:29:22,783 [INFO] Formatted via: template — Integral Coach Factory ICF Indian Railway Various Trade Apprentices Recruitment 2026 Result for 1010 Post
+2026-12-19 10:29:23,366 [ERROR] ❌ Publish failed [401]: {"success":false,"error":"Unauthorized"}
+2026-12-19 10:29:23,366 [WARNING] Retry 1/2 — 6 sec ruk raha hun (WAF cool-down)...
+2026-12-19 10:29:29,662 [ERROR] ❌ Publish failed [401]: {"success":false,"error":"Unauthorized"}
+2026-12-19 10:29:29,662 [WARNING] Retry 2/2 — 6 sec ruk raha hun (WAF cool-down)...
+2026-12-19 10:29:35,960 [ERROR] ❌ Publish failed [401]: {"success":false,"error":"Unauthorized"}
+2026-12-19 10:29:39,961 [INFO] 📊 Format+Publish summary: 1/1 formatted, 0/1 published as draft.
+2026-12-19 10:29:39,961 [INFO] 📝 [Results] Format+Publish: 0/1 drafts saved. Failed: ['Integral Coach Factory ICF Indian Railway Various Trade Apprentices Recruitment 2026 Result for 1010 Post']
+2026-12-19 10:29:39,961 [INFO] [SarkariResult] [Answer Key] Checking https://www.sarkariresult.com/answerkey/ ...
+2026-12-19 10:29:43,519 [INFO] [SarkariResult] [Answer Key] No new post. Skipping.
+2026-12-19 10:29:43,519 [INFO] ⏭️  [SarkariResult] [Answer Key] No new post.
+2026-12-19 10:29:43,519 [INFO] [SarkariResult] [Syllabus] Checking https://www.sarkariresult.com/syllabus/ ...
+2026-12-19 10:29:45,692 [INFO] [SarkariResult] [Syllabus] No new post. Skipping.
+2026-12-19 10:29:45,693 [INFO] ⏭️  [SarkariResult] [Syllabus] No new post.
+2026-12-19 10:29:45,693 [INFO] [SarkariResult] [Admission] Checking https://www.sarkariresult.com/admission/ ...
+2026-12-19 10:29:48,190 [INFO] [SarkariResult] [Admission] No new post. Skipping.
+2026-12-19 10:29:48,190 [INFO] ⏭️  [SarkariResult] [Admission] No new post.
+2026-12-19 10:29:48,190 [INFO] [SarkariResult] [Certificate] Checking https://www.sarkariresult.com/certificate/ ...
+2026-12-19 10:29:53,052 [INFO] [SarkariResult] [Certificate] No new post. Skipping.
+2026-12-19 10:29:53,052 [INFO] ⏭️  [SarkariResult] [Certificate] No new post.
+2026-12-19 10:29:53,052 [INFO] [SarkariResult] [Outsourcing / Offline Jobs] Checking https://www.sarkariresult.com/outsourcing/ ...
+2026-12-19 10:29:55,724 [INFO] [SarkariResult] [Outsourcing / Offline Jobs] No new post. Skipping.
+2026-12-19 10:29:55,724 [INFO] ⏭️  [SarkariResult] [Outsourcing / Offline Jobs] No new post.
+2026-12-19 10:29:55,724 [INFO] [SarkariResult] [Important] Checking https://www.sarkariresult.com/important/ ...
+2026-12-19 10:29:58,694 [INFO] [SarkariResult] [Important] No new post. Skipping.
+2026-12-19 10:29:58,694 [INFO] ⏭️  [SarkariResult] [Important] No new post.
+2026-12-19 10:29:58,694 [INFO] ============================================================
+2026-12-19 10:29:58,694 [INFO] ✅ [run_once] Check complete. any_new_post=True
+2026-12-19 10:29:58,694 [INFO] ============================================================
+

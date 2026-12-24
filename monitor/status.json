@@ -1,24 +1,27 @@
 {
   "repo": "sarkariresultguthub-droid/work_baby",
-  "generated_at_utc": "2026-12-24T13:24:49.076358+00:00",
+  "generated_at_utc": "2026-12-24T19:53:45.606001+00:00",
   "date": "2026-12-24",
   "runs": {
-    "total_runs_today": 2,
-    "success": 1,
+    "total_runs_today": 3,
+    "success": 2,
     "failed": 0,
     "other": 1,
     "run_times_utc": [
       "2026-12-24T05:50:08Z",
-      "2026-12-24T13:21:49Z"
+      "2026-12-24T13:21:49Z",
+      "2026-12-24T19:47:48Z"
     ],
-    "last_run_utc": "2026-12-24T13:21:49Z"
+    "last_run_utc": "2026-12-24T19:47:48Z"
   },
   "scraped": {
-    "total_files": 6,
+    "total_files": 15,
     "by_category": {
+      "Admission": 1,
       "Answer Key": 2,
-      "Latest Job": 3,
-      "Results": 1
+      "Latest Job": 9,
+      "Outsourcing Offline Jobs": 1,
+      "Results": 2
     }
   }
 }

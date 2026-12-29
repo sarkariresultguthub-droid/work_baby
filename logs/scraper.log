@@ -109410,3 +109410,81 @@
 2026-12-28 18:43:16,017 [INFO] ✅ [run_once] Check complete. any_new_post=True
 2026-12-28 18:43:16,017 [INFO] ============================================================
 
+2026-12-29 02:12:11,248 [INFO] 
+============================================================
+2026-12-29 02:12:11,248 [INFO] 🔍 [run_once] Check started at 2026-12-29T02:12:11.248770Z
+2026-12-29 02:12:11,248 [INFO] ============================================================
+2026-12-29 02:12:11,248 [INFO] [SarkariResult] [Latest Job] Checking https://www.sarkariresult.com/latestjob/ ...
+2026-12-29 02:12:15,952 [INFO] [SarkariResult] [Latest Job] No new post. Skipping.
+2026-12-29 02:12:15,953 [INFO] ⏭️  [SarkariResult] [Latest Job] No new post.
+2026-12-29 02:12:15,954 [INFO] [SarkariResult] [Admit Card] Checking https://www.sarkariresult.com/admitcard/ ...
+2026-12-29 02:13:26,110 [WARNING] Attempt 1: https://www.sarkariresult.com/admitcard/ error — HTTPConnectionPool(host='api.scraperapi.com', port=80): Read timed out. (read timeout=70)
+2026-12-29 02:13:26,110 [INFO] Waiting 4.8s before retry...
+2026-12-29 02:13:34,995 [INFO] [SarkariResult] [Admit Card] No new post. Skipping.
+2026-12-29 02:13:34,996 [INFO] ⏭️  [SarkariResult] [Admit Card] No new post.
+2026-12-29 02:13:34,996 [INFO] [SarkariResult] [Results] Checking https://www.sarkariresult.com/result/ ...
+2026-12-29 02:14:45,189 [WARNING] Attempt 1: https://www.sarkariresult.com/result/ error — HTTPConnectionPool(host='api.scraperapi.com', port=80): Read timed out. (read timeout=70)
+2026-12-29 02:14:45,189 [INFO] Waiting 6.5s before retry...
+2026-12-29 02:14:57,760 [INFO] [SarkariResult] [Results] ✅ 1 NAYA post mila! Full data fetch kar raha hun...
+2026-12-29 02:15:00,497 [INFO] [SarkariResult] 1 posts saved -> data/2026-12-29/Results/
+2026-12-29 02:15:00,916 [ERROR] Telegram error: 404 — {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 02:15:00,916 [INFO] ✅ [SarkariResult] [Results] 1 naye posts saved -> data/2026-12-29/Results
+2026-12-29 02:15:01,083 [WARNING] Groq key #1 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-29 02:15:01,176 [WARNING] Groq key #2 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-29 02:15:01,287 [WARNING] Groq key #3 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-29 02:15:01,385 [WARNING] Groq key #4 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-29 02:15:01,481 [WARNING] Groq key #5 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-29 02:15:01,580 [WARNING] Groq key #6 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-29 02:15:01,679 [WARNING] Groq key #7 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-29 02:15:01,786 [WARNING] Groq key #8 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-29 02:15:01,882 [WARNING] Groq key #9 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-29 02:15:01,978 [WARNING] Groq key #10 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-29 02:15:02,073 [WARNING] Groq key #11 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-29 02:15:02,171 [WARNING] Groq key #12 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-29 02:15:02,284 [WARNING] Groq key #13 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-29 02:15:02,378 [WARNING] Groq key #14 unexpected [404]: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+2026-12-29 02:15:02,378 [ERROR] Saari Groq keys fail ho gayin — template fallback use ho raha hai.
+2026-12-29 02:15:02,379 [INFO] Formatted via: template — BSF Assistant Sub Inspector ASI Stenographer and Head Constable HC Ministerial Recruitment 2024 Download CBT Exam Result for 1526 Post
+2026-12-29 02:15:03,538 [ERROR] ❌ Publish failed [401]: {"success":false,"error":"Unauthorized"}
+2026-12-29 02:15:03,538 [WARNING] Retry 1/2 — 6 sec ruk raha hun (WAF cool-down)...
+2026-12-29 02:15:09,809 [ERROR] ❌ Publish failed [401]: {"success":false,"error":"Unauthorized"}
+2026-12-29 02:15:09,809 [WARNING] Retry 2/2 — 6 sec ruk raha hun (WAF cool-down)...
+2026-12-29 02:15:16,106 [ERROR] ❌ Publish failed [401]: {"success":false,"error":"Unauthorized"}
+2026-12-29 02:15:20,107 [INFO] 📊 Format+Publish summary: 1/1 formatted, 0/1 published as draft.
+2026-12-29 02:15:20,107 [INFO] 📝 [Results] Format+Publish: 0/1 drafts saved. Failed: ['BSF Assistant Sub Inspector ASI Stenographer and Head Constable HC Ministerial Recruitment 2024 Download CBT Exam Result for 1526 Post']
+2026-12-29 02:15:20,107 [INFO] [SarkariResult] [Answer Key] Checking https://www.sarkariresult.com/answerkey/ ...
+2026-12-29 02:15:22,417 [INFO] [SarkariResult] [Answer Key] No new post. Skipping.
+2026-12-29 02:15:22,418 [INFO] ⏭️  [SarkariResult] [Answer Key] No new post.
+2026-12-29 02:15:22,418 [INFO] [SarkariResult] [Syllabus] Checking https://www.sarkariresult.com/syllabus/ ...
+2026-12-29 02:15:24,466 [INFO] [SarkariResult] [Syllabus] No new post. Skipping.
+2026-12-29 02:15:24,466 [INFO] ⏭️  [SarkariResult] [Syllabus] No new post.
+2026-12-29 02:15:24,466 [INFO] [SarkariResult] [Admission] Checking https://www.sarkariresult.com/admission/ ...
+2026-12-29 02:15:26,424 [INFO] [SarkariResult] [Admission] No new post. Skipping.
+2026-12-29 02:15:26,424 [INFO] ⏭️  [SarkariResult] [Admission] No new post.
+2026-12-29 02:15:26,424 [INFO] [SarkariResult] [Certificate] Checking https://www.sarkariresult.com/certificate/ ...
+2026-12-29 02:15:32,877 [INFO] [SarkariResult] [Certificate] No new post. Skipping.
+2026-12-29 02:15:32,878 [INFO] ⏭️  [SarkariResult] [Certificate] No new post.
+2026-12-29 02:15:32,878 [INFO] [SarkariResult] [Outsourcing / Offline Jobs] Checking https://www.sarkariresult.com/outsourcing/ ...
+2026-12-29 02:15:36,288 [INFO] [SarkariResult] [Outsourcing / Offline Jobs] No new post. Skipping.
+2026-12-29 02:15:36,288 [INFO] ⏭️  [SarkariResult] [Outsourcing / Offline Jobs] No new post.
+2026-12-29 02:15:36,288 [INFO] [SarkariResult] [Important] Checking https://www.sarkariresult.com/important/ ...
+2026-12-29 02:15:38,723 [INFO] [SarkariResult] [Important] No new post. Skipping.
+2026-12-29 02:15:38,723 [INFO] ⏭️  [SarkariResult] [Important] No new post.
+2026-12-29 02:15:38,723 [INFO] ============================================================
+2026-12-29 02:15:38,723 [INFO] ✅ [run_once] Check complete. any_new_post=True
+2026-12-29 02:15:38,723 [INFO] ============================================================
+
